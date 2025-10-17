@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>BootstrapIntegration</title>
+
+    <!-- Bootstrap CSS --> 
+    <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" 
+    rel="stylesheet"> 
+    
+    <!-- Scripts for Bootstrap functionality (Popper.js and Bootstrap.js) --> 
+    <script 
+    src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js">
+    </script> 
+    
+    <script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js">
+    </script>
+
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Bootstrap Login</title> 
+    <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap">
+
+    <style>
+        body {
+            background-color: #FAF8F0; /* Sandy Off-white */
+            color: #5C4033; /* Earthy Brown */
+        }
+
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #FAF8F0; /* Sandy Off-white */
+        }
+
+        .login-card {
+            padding: 1.5rem;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            background-color: #FFFFFF;
+            border: 2px solid #A5D6A7; /* Soft Green Border */
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .login-card h2 {
+            color: #76B852; /* Animal Crossing Leaf Green */
+        }
+
+        .form-control {
+            background-color: #FFFBEF; /* Light Cream */
+            border: 1px solid #C8E6C9; /* Lighter Green Border */
+            color: #5C4033;
+        }
+
+        .form-control:focus {
+            background-color: #FFFBEF;
+            border-color: #76B852;
+            box-shadow: 0 0 0 0.25rem rgba(118, 184, 82, 0.25);
+        }
+
+        .btn-primary {
+            background-color: #4DB6AC; /* Nook Inc. Teal */
+            border-color: #4DB6AC;
+        }
+
+        .btn-primary:hover {
+            background-color: #26A69A; /* Darker Teal */
+            border-color: #26A69A;
+        }
+
+        .exercise-container {
+            border: 2px solid #A5D6A7; /* Soft Green Border */
+            padding: 10px;
+            margin-top: 10px;
+            background-color: #fff;
+        }
+
+        .exercise-container h4 {
+            color: #76B852; /* Animal Crossing Leaf Green */
+        }
+
+        /* Custom colors for grid columns */
+        .bg-ac-green { background-color: #A5D6A7 !important; }
+        .bg-ac-teal { background-color: #4DB6AC !important; }
+        .bg-ac-brown { background-color: #A1887F !important; }
+
+        .container {
+            padding-bottom: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="login-container">
+        <div class="login-card">
+            <h2 class="text-center"><b>Login</b></h2>
+            <h6 class="text-center">login in nowww</h6>
+            <form>
+                <div class="mb-3">
+                    <label for="email" class="form-label"><b>Email</b></label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label"><b>Password</b></label>
+                    <input type="password" class="form-control" id="password" placeholder="Enter your password">
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Login</button>
+            </form>
+        </div>
+    </div>
+
+    
+    <div class="exercise-container">
+        <h4><b>Exercise 1: Equal Columns.</b></h4>
+        <div class="row">
+            <div class="col bg-ac-green text-white p-3">Column 1</div>
+            <div class="col bg-ac-teal text-white p-3">Column 2</div>
+            <div class="col bg-ac-brown text-white p-3">Column 3</div>
+        </div>
+    </div>
+
+    <div class="exercise-container"> 
+        <h4><b>Exercise 2: Fixed Column Sizes.</b></h4>
+        <div class="row"> 
+            <div class="col-4 bg-ac-green text-white p-2">Column 1 (4/12)</div> 
+            <div class="col-8 bg-ac-teal text-white p-2">Column 2 (8/12)</div> 
+        </div> 
+    </div> 
+
+    <div class="exercise-container">
+        <h4><b>Exercise 3: Responsive Grid.</b></h4> 
+        <div class="row"> 
+            <div class="col-12 col-sm-6 col-lg-4 bg-ac-green text-white p-2">Im a Box (1)</div> 
+            <div class="col-12 col-md-8 col-lg-4 bg-ac-teal text-white p-2">Im a Box (2)</div> 
+            <div class="col-12 col-lg-4 bg-ac-brown text-white p-2">Im a Box (3)</div> 
+        </div> 
+    </div> 
+    </div>
+</body>
+</html>
